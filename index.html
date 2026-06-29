@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Brain Byte Challenge</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Times+New+Roman&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#edf4f8;
+
+font-family:"Times New Roman",serif;
+
+}
+
+.container{
+
+width:95%;
+
+max-width:1100px;
+
+margin:auto;
+
+background:white;
+
+margin-top:20px;
+
+margin-bottom:20px;
+
+padding:20px;
+
+border-radius:12px;
+
+box-shadow:0px 0px 15px rgba(0,0,0,.25);
+
+}
+
+.header{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+}
+
+.header img{
+
+width:90px;
+
+}
+
+.school{
+
+text-align:center;
+
+}
+
+.school h1{
+
+font-size:42px;
+
+}
+
+.school h2{
+
+font-size:34px;
+
+margin-top:5px;
+
+}
+
+.school h3{
+
+margin-top:10px;
+
+font-size:32px;
+
+color:#004d40;
+
+}
+
+.info{
+
+margin-top:20px;
+
+border:3px dashed black;
+
+padding:15px;
+
+display:flex;
+
+justify-content:space-between;
+
+flex-wrap:wrap;
+
+font-size:24px;
+
+font-weight:bold;
+
+line-height:45px;
+
+}
+
+.student{
+
+margin-top:25px;
+
+}
+
+.student label{
+
+font-size:24px;
+
+font-weight:bold;
+
+}
+
+.student input{
+
+width:100%;
+
+padding:14px;
+
+font-size:22px;
+
+margin-top:10px;
+
+border-radius:8px;
+
+border:2px solid gray;
+
+}
+
+.instructions{
+
+margin-top:20px;
+
+padding:15px;
+
+background:#eef8ee;
+
+border-left:8px solid green;
+
+font-size:22px;
+
+}
+
+.question{
+
+margin-top:25px;
+
+padding:20px;
+
+border:1px solid #ddd;
+
+border-radius:10px;
+
+background:#fafafa;
+
+}
+
+.question p{
+
+font-size:24px;
+
+font-weight:bold;
+
+margin-bottom:15px;
+
+}
+
+.option{
+
+font-size:21px;
+
+margin:10px 0;
+
+}
+
+.option input{
+
+margin-right:10px;
+
+}
+
+button{
+
+display:block;
+
+margin:auto;
+
+margin-top:35px;
+
+padding:15px 45px;
+
+font-size:24px;
+
+background:#00695c;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#004d40;
+
+}
+
+#result{
+
+margin-top:30px;
+
+text-align:center;
+
+font-size:30px;
+
+font-weight:bold;
+
+}
+
+#certificate{
+
+display:none;
+
+margin-top:50px;
+
+border:10px solid gold;
+
+padding:35px;
+
+border-radius:12px;
+
+background:white;
+
+}
+
+.cert-header{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:20px;
+
+}
+
+.cert-header img{
+
+width:80px;
+
+}
+
+.cert-school{
+
+text-align:center;
+
+}
+
+.cert-school h1{
+
+font-size:40px;
+
+}
+
+.cert-school h2{
+
+font-size:32px;
+
+}
+
+.cert-school h3{
+
+font-size:30px;
+
+color:#004d40;
+
+}
+
+.cert-title{
+
+text-align:center;
+
+font-size:48px;
+
+color:#b8860b;
+
+margin-top:25px;
+
+font-weight:bold;
+
+}
+
+.cert-text{
+
+margin-top:30px;
+
+text-align:center;
+
+font-size:28px;
+
+line-height:55px;
+
+}
+
+#studentCertificate{
+
+font-size:42px;
+
+color:#c62828;
+
+font-weight:bold;
+
+}
+
+.sign{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-top:60px;
+
+font-size:24px;
+
+}
+
+@media(max-width:768px){
+
+.school h1{
+
+font-size:30px;
+
+}
+
+.school h2{
+
+font-size:24px;
+
+}
+
+.school h3{
+
+font-size:22px;
+
+}
+
+.info{
+
+font-size:18px;
+
+}
+
+.question p{
+
+font-size:20px;
+
+}
+
+.option{
+
+font-size:18px;
+
+}
+
+button{
+
+width:100%;
+
+font-size:20px;
+
+}
+
+.cert-title{
+
+font-size:32px;
+
+}
+
+.cert-text{
+
+font-size:20px;
+
+line-height:40px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<img src="logo.png">
+
+<div class="school">
+
+<h1>DELHI PUBLIC SCHOOL</h1>
+
+<h2>NADERGUL</h2>
+
+<h3>BRAIN BYTE CHALLENGE</h3>
+
+</div>
+
+</div>
+
+<div class="info">
+
+<div>
+
+Subject : Computers<br>
+
+Lesson-1 : Know Your Computer
+
+</div>
+
+<div>
+
+Grade : Ⅱ<br>
+
+Section : _______
+
+</div>
+
+</div>
+
+<div class="student">
+
+<label>Student Name</label>
+
+<input
+type="text"
+id="studentName"
+placeholder="Enter Your Name">
+
+</div>
+
+<div class="instructions">
+
+📖 Read each question carefully and choose the correct answer.
+
+</div>
+
+<div id="quiz">
+
+<!-- Questions will come in Part 2 -->
+
+</div>
+
+<button onclick="checkQuiz()">
+
+Submit Quiz
+
+</button>
+
+<div id="result"></div>
+
+<div id="certificate">
+
+<!-- Certificate comes in Part 7 -->
+
+</div>
+
+<script>
+
+/* PART 2 STARTS HERE */
+const questions = [
+
+{
+question:"1. Which of these is not a type of computer?",
+options:[
+"Tablet",
+"Fan",
+"SmartPhone",
+"Desktop "
+],
+answer:1
+},
+
+{
+question:"2.Which computer can you carry easily in your school bag?",
+options:[
+"Desktop",
+"Television",
+"Laptop",
+"Printer"
+],
+answer:2
+},
+
+{
+question:"3. Aarav wants to draw by touching the screen. Which computer should he use?",
+options:[
+"Desktop",
+"Tablet",
+"Keyboard",
+"Mouse"
+],
+answer:1
+}
+
+];
+
+function loadQuestions(){
+
+let html="";
+
+questions.forEach((q,index)=>{
+
+html+=`
+
+<div class="question">
+
+<p>${q.question}</p>
+
+<div style="display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:12px;">
+
+`;
+
+q.options.forEach((option,i)=>{
+
+html+=`
+
+<label class="option">
+
+<input
+type="radio"
+name="q${index}"
+value="${i}">
+
+${option}
+
+</label>
+
+`;
+
+});
+
+html+=`
+
+</div>
+
+</div>
+
+`;
+
+});
+
+document.getElementById("quiz").innerHTML=html;
+
+}
+
+loadQuestions();
+
+/* PART 3 STARTS HERE */
+// ================================
+// ADD QUESTIONS 4, 5 AND 6
+// ================================
+
+questions.push(
+
+{
+question:"4. Which computer usually stays on a desk?",
+options:[
+"Laptop",
+"SmartPhone",
+"Desktop",
+"Tablet"
+],
+answer:2
+},
+
+{
+question:"5.Riya types her name using the keyboard. The keyboard is an ________.",
+options:[
+"Output device",
+"Input device",
+"Speakers",
+"Storage device"
+],
+answer:1
+},
+
+{
+question:"6. Which of these is called the brain of the computer?",
+options:[
+"Keyboard",
+"Monitor",
+"CPU",
+"Mouse"
+],
+answer:2
+}
+
+);
+
+// Reload all questions
+loadQuestions();
+
+
+/* PART 4 STARTS HERE */
+/* ===========================
+   PART 4 STARTS HERE
+   Questions 7 to 10
+=========================== */
+
+questions.push(
+
+{
+question:"7. Which device is used to listen to sound?",
+options:[
+"Monitor",
+"Speaker",
+"Keyboard",
+"Mouse"
+],
+answer:1
+},
+
+{
+question:"8.Which of the following is a disadvantage of using a computer too much?",
+options:[
+"It can hurt your eyes and body.",
+"It helps in learning.",
+"It solves sums quickly.",
+"It stores many documents"
+],
+answer:0
+},
+
+{
+question:"9. Which machine prints your work on paper?",
+options:[
+"CPU",
+"Printer",
+"Mouse",
+"Monitor"
+],
+answer:1
+},
+
+{
+question:"10. What comes first in the Input–Process–Output cycle?",
+options:[
+"Output",
+"Process",
+"Save",
+"Input"
+],
+answer:3
+}
+
+);
+
+// Reload questions after adding Question 7–10
+loadQuestions();
+
+/* ===========================
+   PART 5 STARTS HERE
+=========================== */
+// =============================
+// QUIZ EVALUATION
+// =============================
+
+function checkQuiz(){
+
+const student=document.getElementById("studentName").value.trim();
+
+if(student==""){
+
+alert("Please enter your name.");
+
+document.getElementById("studentName").focus();
+
+return;
+
+}
+
+let score=0;
+
+questions.forEach((q,index)=>{
+
+const selected=document.querySelector(
+'input[name="q'+index+'"]:checked'
+);
+
+if(selected){
+
+if(Number(selected.value)===q.answer){
+
+score++;
+
+}
+
+}
+
+});
+
+const result=document.getElementById("result");
+
+if(score===questions.length){
+
+result.style.color="green";
+
+result.innerHTML="🎉 Congratulations!<br>You scored <b>"+score+" / "+questions.length+"</b>";
+
+showCertificate(student,score);
+
+}
+else{
+
+result.style.color="red";
+
+result.innerHTML="❌ You scored <b>"+score+" / "+questions.length+
+"</b><br><br>Score 10/10 to receive your certificate.";
+
+document.getElementById("certificate").style.display="none";
+
+}
+
+}
+
+// =============================
+// CERTIFICATE FUNCTION
+// =============================
+
+function showCertificate(student,score){
+
+const today=new Date();
+
+const certificateNumber="BBC-"+today.getFullYear()+"-"+Math.floor(Math.random()*9000+1000);
+
+document.getElementById("certificate").style.display="block";
+
+document.getElementById("certificate").innerHTML=`
+
+<div class="cert-header">
+
+<img src="logo.png">
+
+<div class="cert-school">
+
+<h1>DELHI PUBLIC SCHOOL</h1>
+
+<h2>NADERGUL</h2>
+
+<h3>Brain Byte Challenge</h3>
+
+</div>
+
+</div>
+
+<div class="cert-title">
+
+CERTIFICATE OF EXCELLENCE
+
+</div>
+
+<div class="cert-text">
+
+This Certificate is proudly awarded to
+
+<br><br>
+
+<div id="studentCertificate">
+
+${student}
+
+</div>
+
+for achieving a perfect score of
+
+<b>${score}/${questions.length}</b>
+
+in
+
+<b>Brain Byte Challenge</b>
+
+<br><br>
+
+Subject : Computers
+
+<br>
+
+Lesson : Know Your Computer
+
+<br><br>
+
+Date : ${today.toLocaleDateString()}
+
+<br>
+
+Certificate No : ${certificateNumber}
+
+</div>
+
+<div class="sign">
+
+<div>
+
+____________________
+
+<br>
+
+Class Teacher
+
+</div>
+
+<div>
+
+____________________
+
+<br>
+
+Principal
+
+</div>
+
+</div>
+
+<br><br>
+
+<center>
+
+<button onclick="window.print()">
+
+🖨 Download / Print Certificate
+
+</button>
+
+</center>
+
+`;
+
+}
+
+/* ===========================
+   PART 6 STARTS HERE
+=========================== */
+
+// =============================
+// DOWNLOAD CERTIFICATE
+// =============================
+
+function downloadCertificate(){
+
+    window.print();
+
+}
+
+// Add Download Button
+document.addEventListener("DOMContentLoaded",function(){
+
+const certificate=document.getElementById("certificate");
+
+const downloadBtn=document.createElement("button");
+
+downloadBtn.innerHTML="📥 Download Certificate";
+
+downloadBtn.style.background="#1565c0";
+
+downloadBtn.style.marginTop="20px";
+
+downloadBtn.onclick=downloadCertificate;
+
+certificate.appendChild(downloadBtn);
+
+});
+
+
+// =============================
+// PRINT STYLES
+// =============================
+
+const printStyle=document.createElement("style");
+
+printStyle.innerHTML=`
+
+@media print{
+
+body{
+
+background:white;
+
+}
+
+.container{
+
+box-shadow:none;
+
+padding:0;
+
+margin:0;
+
+}
+
+.header,
+.student,
+.instructions,
+#quiz,
+button,
+#result{
+
+display:none !important;
+
+}
+
+#certificate{
+
+display:block !important;
+
+border:8px solid gold;
+
+margin:0;
+
+padding:30px;
+
+page-break-inside:avoid;
+
+}
+
+}
+
+`;
+
+document.head.appendChild(printStyle);
+
+
+/* ===========================
+   PART 7 STARTS HERE
+=========================== */
+// =============================
+// CONFETTI EFFECT
+// =============================
+
+function launchConfetti(){
+
+    for(let i=0;i<100;i++){
+
+        let confetti=document.createElement("div");
+
+        confetti.style.position="fixed";
+        confetti.style.width="10px";
+        confetti.style.height="10px";
+        confetti.style.background=
+        ["red","blue","green","orange","purple","gold"]
+        [Math.floor(Math.random()*6)];
+
+        confetti.style.left=Math.random()*100+"vw";
+        confetti.style.top="-20px";
+        confetti.style.borderRadius="50%";
+        confetti.style.zIndex="9999";
+        confetti.style.transition="all 3s linear";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(()=>{
+
+            confetti.style.top="100vh";
+            confetti.style.transform="rotate(720deg)";
+
+        },50);
+
+        setTimeout(()=>{
+
+            confetti.remove();
+
+        },3000);
+
+    }
+
+}
+
+// Show confetti whenever certificate appears
+const oldShowCertificate=showCertificate;
+
+showCertificate=function(student,score){
+
+    oldShowCertificate(student,score);
+
+    launchConfetti();
+
+};
+
+
+// =============================
+// FOOTER
+// =============================
+
+const footer=document.createElement("div");
+
+footer.style.textAlign="center";
+footer.style.marginTop="40px";
+footer.style.padding="15px";
+footer.style.color="gray";
+footer.style.fontSize="18px";
+
+footer.innerHTML="© Delhi Public School, Nadergul | Brain Byte Challenge";
+
+document.querySelector(".container").appendChild(footer);
+
+
+// =============================
+// END OF FILE
+// =============================
+
+</script>
+
+</body>
+
+</html>
+</script>
+
+</body>
+
+</html>
